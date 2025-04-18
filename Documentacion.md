@@ -4,3 +4,12 @@ Link del documento:
 # Historias de Usuario
 Link del documento:
 [Historias de Usuario]()
+# Plan de Seguridad
+Link del documento:
+[Plan de seguridad]()
+# Autenticación JWT:
+Link del documento:
+[Autenticacion JWT]()
+# Test Case:
+Link del documento:
+[Test Case]()
