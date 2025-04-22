@@ -47,7 +47,7 @@
         <tr>
            <th>Gabriel Ignacio</th>
            <th>Bonzon</th>
-           <th>xNachooox2442</th>
+           <th>Nacho-Bonzon2442</th>
            <th><a href="mailto:nachobonzon1@gmail.com">nachobonzon1@gmail.com</a></th>
            <th>Developer</th>   
        </tr>
