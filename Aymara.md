@@ -26,7 +26,7 @@
        <tr>
            <th>Damián Nicolás</th>
            <th>Figueroa</th>
-           <th>Nico2384</th>
+           <th>Nico2384/conichan</th>
            <th><a href="mailto:damiannicolasfigueroa2024@gmail.com">damiannicolasfigueroa2024@gmail.com</a></th>
            <th>Developer</th>   
        </tr>
