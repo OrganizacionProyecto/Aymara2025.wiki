@@ -20,7 +20,9 @@ Planning Sprint 2
 ---
 
 Sprint 0
+
 Ceremonia de Planning – Sprint 0
+
 Fecha: Martes 18/04/2025
 
 Participantes:
