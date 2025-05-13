@@ -27,21 +27,21 @@ Fecha: Martes 18/04/2025
 
 Participantes:
 
-oaquinCamino12 - Camino Alonso Joaquin Nicolas - [Scrum Master]
+* JoaquinCamino12 - Camino Alonso Joaquin Nicolas - [Scrum Master]
 
-mrMartinOk - Nicolás Emanuel Martin - [Backend]
+* mrMartinOk - Nicolás Emanuel Martin - [Backend]
 
-Nico2384 - Figueroa Damián Nicolás - [Backend]
+* Nico2384 - Figueroa Damián Nicolás - [Backend]
 
-19021976maria - María Coronel - [Backend]
+* 19021976maria - María Coronel - [Backend]
 
-waltercamino - Camino Walter Daniel - [Frontend]
+* waltercamino - Camino Walter Daniel - [Frontend]
 
-CeCogot - Cecilia Edith Cogot - [Frontend]
+* CeCogot - Cecilia Edith Cogot - [Frontend]
 
-Nacho-Bonzon2442 - Gabriel Ignacio Bonzon -  [Frontend]
+* Nacho-Bonzon2442 - Gabriel Ignacio Bonzon -  [Frontend]
 
-AntonellaAc - Antonella Acosta Gómez -  [Frontend]
+* AntonellaAc - Antonella Acosta Gómez -  [Frontend]
 
 Planificación de objetivos del Sprint 0
 
