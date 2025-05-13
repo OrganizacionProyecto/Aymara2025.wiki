@@ -1,10 +1,55 @@
-# Sprint 0
-# Planificación del Sprint 0
+Sprint 0
 
-**Fecha de la Ceremonia de Planificación:** Antes del inicio del Sprint 0
-**Participantes:** Equipo de Desarrollo (Frontend y Backend), Scrum Master
+Planning Sprint 0
+* Daily Scrum (próximamente)
+* Review Sprint 0 (próximamente)
+* Retrospective Sprint 0 (próximamente)
 
-## Agenda de la Planificación del Sprint 0:
+Sprint 1 (próximamente)
+Planning Sprint 1
+* Daily Scrum
+* Review Sprint 1
+* Retrospective Sprint 1
+
+Sprint 2 (próximamente)
+Planning Sprint 2
+* Daily Scrum
+* Review Sprint 2
+* Retrospective Sprint 2
+
+
+Sprint 0
+Ceremonia de Planning – Sprint 0
+Fecha: Martes 18/04/2025
+
+Participantes:
+
+oaquinCamino12 - Camino Alonso Joaquin Nicolas - [Scrum Master]
+
+mrMartinOk - Nicolás Emanuel Martin - [Backend]
+
+Nico2384 - Figueroa Damián Nicolás - [Backend]
+
+19021976maria - María Coronel - [Backend]
+
+waltercamino - Camino Walter Daniel - [Frontend]
+
+CeCogot - Cecilia Edith Cogot - [Frontend]
+
+Nacho-Bonzon2442 - Gabriel Ignacio Bonzon -  [Frontend]
+
+AntonellaAc - Antonella Acosta Gómez -  [Frontend]
+
+Planificación de objetivos del Sprint 0
+
+Organizar estructura del nuevo Proyecto para definir las tareas de todo el equipo.
+
+| Col1 | Col2 | Col3 | Col4 | Col5 | Col6 | Col7 | Col8 | Col9 |
+|------|------|------|------|------|------|------|------|------|
+|     1|     2|     3|     4|     5|     6|     7|     8|     9|
+|    10|    11|    12|    13|    14|    15|    16|    17|    18|
+
+
 
 * **Seleccionar los elementos prioritarios para el Sprint 0:**
     * Definir los roles de los miembros del equipo Scrum (Scrum master y Developer team).
