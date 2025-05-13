@@ -51,20 +51,7 @@
            <th><a href="mailto:nachobonzon1@gmail.com">nachobonzon1@gmail.com</a></th>
            <th>Developer</th>   
        </tr>
-       <tr>
-           <th>Antonella</th>
-           <th>Acosta Gómez</th>
-           <th>AntonellaAc</th>
-           <th><a href="mailto:antonellacosta_93@hotmail.com">antonellacosta_93@hotmail.com</a></th>
-           <th>Developer</th>   
-       </tr>
-        <tr>
-           <th>Maria Belen</th>
-           <th>Colado</th>
-           <th>MariaBelen1</th>
-           <th><a href="mailto:mriabelencolado@gmail.com">mriabelencolado@gmail.com</a></th>
-           <th>Developer</th>   
-       </tr>
+
 </table>
 <br>
 
