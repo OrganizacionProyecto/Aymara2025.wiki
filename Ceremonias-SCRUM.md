@@ -44,10 +44,18 @@ Planificación de objetivos del Sprint 0
 
 Organizar estructura del nuevo Proyecto para definir las tareas de todo el equipo.
 
-| Col1 | Col2 | Col3 | Col4 | Col5 | Col6 | Col7 | Col8 | Col9 |
-|------|------|------|------|------|------|------|------|------|
-|     1|     2|     3|     4|     5|     6|     7|     8|     9|
-|    10|    11|    12|    13|    14|    15|    16|    17|    18|
+| Tareas | Responsables | Estado |
+|------|------|------|
+|  Creacion del nuevo Repositorio   |  Joaquin Camino   |  Completo   |
+|  Creación de Issues   |  Joaquin Camino, Walter Camino, Cecilia Cogot, Ignacio Bonzon, Figueroa Nicolas, Nicolas Martin    |  Completo   |
+|  3   |  C   |  γ   |
+|  4   |  D   |  δ   |
+|  5   |  E   |  ε   |
+|  6   |  F   |  ζ   |
+|  7   |  G   |  η   |
+|  8   |  H   |  θ   |
+|  9   |  I   |  ι   |
+
 
 
 
