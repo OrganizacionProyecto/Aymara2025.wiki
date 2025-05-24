@@ -33,8 +33,6 @@ Participantes:
 
 * Nico2384 - Figueroa Damián Nicolás - [Backend]
 
-* 19021976maria - María Coronel - [Backend]
-
 * waltercamino - Camino Walter Daniel - [Frontend]
 
 * CeCogot - Cecilia Edith Cogot - [Frontend]
@@ -79,11 +77,11 @@ Resumen general:
 
 ----
 
-Sprint 1 - Aymara-App
+Sprint 1 - Aymara Web
 
 Resumen
 
-El Sprint 1 del proyecto Aymara-App marcó el inicio del desarrollo de funcionalidades clave para la aplicación web, enfocadas en la autenticación de usuarios, gestión de perfiles y un sistema de comercio electrónico básico. Este sprint, con una duración de 3 semanas, se centró en establecer una base sólida para la interacción de usuarios con la plataforma, integrando elementos en la experiencia del usuario.
+El Sprint 1 del proyecto Aymara-Web marcó el inicio del desarrollo de funcionalidades clave para la aplicación web, enfocadas en la autenticación de usuarios, gestión de perfiles y un sistema de comercio electrónico básico. Este sprint, con una duración de 3 semanas, se centró en establecer una base sólida para la interacción de usuarios con la plataforma, integrando elementos en la experiencia del usuario.
 
 *Objetivos del Sprint*
 
@@ -94,7 +92,7 @@ El Sprint 1 del proyecto Aymara-App marcó el inicio del desarrollo de funcional
 *Implementar un carrito de compra funcional.
 
 
-*Ceremonia de Planning – Sprint 1*
+*Ceremonia de Planning*
 
 Fecha: Viernes 25/04/2025
 
@@ -105,8 +103,6 @@ Participantes:
 * mrMartinOk - Nicolás Emanuel Martin - [Backend]
 
 * Nico2384 - Figueroa Damián Nicolás - [Backend]
-
-* 19021976maria - María Coronel - [Backend]
 
 * waltercamino - Camino Walter Daniel - [Frontend]
 
@@ -128,7 +124,7 @@ Resultado: Se definieron 5 historias de usuario principales, priorizadas por el 
 *Resumen: Cada miembro reportó avances, bloqueos y planes diarios. Los principales bloqueos incluyeron configuraciones iniciales de JWT y ajustes en la base de datos para categorías.
 
 
-Sprint Review
+*Sprint Review*
 Fecha: jueves 15 de mayo de 2025
 Duración: 1 hora
 Resultado: Se presentó el incremento funcional al Product Owner, incluyendo:
