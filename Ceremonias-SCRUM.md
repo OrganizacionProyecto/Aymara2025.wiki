@@ -142,7 +142,7 @@ Resultado: Se presentó el incremento funcional al Product Owner, incluyendo:
 *Accesibilidad: Mejorar el logo del header con atributos ARIA y un texto alternativo para lectores de pantalla.
 
 
-*Retrospective*
+*Retrospective Sprint 1*
 
 *Lo que aprendimos*
 
