@@ -140,3 +140,37 @@ Resultado: Se presentó el incremento funcional al Product Owner, incluyendo:
 *Carrito de compras: Implementar validaciones para evitar cantidades negativas o superiores al stock disponible.
 *Formulario de contacto: Optimizar la captura de datos, asegurando campos obligatorios claros y mensajes de error intuitivos.
 *Accesibilidad: Mejorar el logo del header con atributos ARIA y un texto alternativo para lectores de pantalla.
+
+
+*Retrospective*
+
+*Lo que aprendimos*
+
+Durante este período, identificamos oportunidades clave para mejorar la experiencia del usuario y la accesibilidad de nuestra plataforma. Cada ajuste propuesto está orientado a fortalecer la usabilidad, minimizar errores y garantizar una navegación más inclusiva para todos los usuarios.
+
+*Aspectos positivos*
+
+- Se ha puesto foco en la experiencia del usuario, buscando una interfaz más intuitiva y fluida.
+- La inclusión de nuevas validaciones permitirá reducir errores en el flujo de compra.
+- Accesibilidad se convirtió en una prioridad, asegurando mejoras para usuarios que emplean lectores de pantalla.
+- La revisión de los formularios garantizará datos más precisos y errores más comprensibles.
+
+*A mejorar*
+
+- Pasarela de pago: Se trabajará en optimizar la interfaz para que el proceso de pago sea más fluido. Además, se agregarán validaciones que reduzcan errores y mejoren la confianza del usuario.
+- Carrito de compras: Implementaremos validaciones que eviten cantidades negativas o mayores al stock disponible, reduciendo inconsistencias en el inventario.
+- Formulario de contacto: Se optimizará la captura de datos con campos obligatorios claros y mensajes de error intuitivos, facilitando la comunicación de los usuarios.
+- Accesibilidad: Se mejorará el logo del encabezado, incorporando atributos ARIA y un texto alternativo que favorezca la experiencia de quienes usan lectores de pantalla.
+
+*Desafios*
+Desarrollar la documentación de forma ordenada y completa para mantener actualizada la wiki,ajustes en las historias de usuario, dificultades para incorporar la pasarela de pago.  
+
+*Acciones a implementar*
+- Rediseño y pruebas de la pasarela de pago para garantizar una experiencia optimizada.
+- Validaciones avanzadas en el carrito de compras para asegurar la coherencia de los datos ingresados.
+- Mejoras en el formulario de contacto para facilitar la interacción con la plataforma.
+- Ajustes de accesibilidad en el header, promoviendo la inclusión de todos los usuarios.
+
+
+
+Con estas mejoras, buscamos fortalecer nuestra plataforma, asegurando una experiencia más intuitiva, segura y accesible para todos. 
