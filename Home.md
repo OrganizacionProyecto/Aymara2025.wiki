@@ -1,5 +1,5 @@
 # Equipo
-![Equipo](https://drive.google.com/file/d/1F7mazP-xJdp3V5wQVkjlC4OgxeFhWFjS/view?usp=sharing)
+![Logo Code Masters](https://github.com/user-attachments/assets/ff5dfaba-c7d4-4d9f-a506-212cdbe26603)
 
 <table>
        <tr><h2>Integrantes</h2></tr>
