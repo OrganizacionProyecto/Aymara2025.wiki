@@ -1,15 +1,14 @@
 # Equipo
 ![Logo Code Masters](https://github.com/user-attachments/assets/b3b4ad21-3496-460f-ac26-96112c401d27)
 
-
 <table>
-       <tr><h2>Integrantes</h2></tr>
-
+       <tr><h1>Integrantes</h1></tr>
        <tr>
            <th>Nombres</th>
            <th>Apellido</th>
            <th>Alias</th>
            <th>Correo</th>
+           <th>Equipo</th>
            <th>Rol</th>   
        </tr>
        <tr>
@@ -17,6 +16,7 @@
            <th>Camino Alonso</th>
            <th>JoaquinCamino12</th>
            <th><a href="mailto:joaquincamino09@gmail.com">joaquincamino09@gmail.com<a/></th>
+           <th>Backend</th>
            <th>Scrum Master</th> 
        </tr>
        <tr>
@@ -24,13 +24,15 @@
            <th>Martin</th>
            <th>IamPurpleBoy</th>
            <th><a href="mailto:nicolas.emanuel.martin@gmail.com">nicolas.emanuel.martin@gmail.com</a></th>
+           <th>Backend</th>
            <th>Developer</th>   
        </tr>
        <tr>
            <th>Damián Nicolás</th>
            <th>Figueroa</th>
-           <th>Nico2384</th>
+           <th>Nico2384/conichan</th>
            <th><a href="mailto:damiannicolasfigueroa2024@gmail.com">damiannicolasfigueroa2024@gmail.com</a></th>
+           <th>Backend</th>
            <th>Developer</th>   
        </tr>
        <tr>
@@ -38,6 +40,7 @@
            <th>Camino</th>
            <th>waltercamino</th>
            <th><a href="mailto:waltercamino@hotmail.com">waltercamino@hotmail.com</a></th>
+           <th>Frontend</th>
            <th>Developer</th>   
        </tr>
        <tr>
@@ -45,16 +48,17 @@
            <th>Cogot</th>
            <th>CeCogot</th>
            <th><a href="mailto:ceciliacogot@gmail.com">ceciliacogot@gmail.com</a></th>
+           <th>Frontend</th>
            <th>Developer</th>   
        </tr>
         <tr>
            <th>Gabriel Ignacio</th>
            <th>Bonzon</th>
-           <th>xNachooox2442</th>
+           <th>xNachooox2442/Nacho-Bonzon2442</th>
            <th><a href="mailto:nachobonzon1@gmail.com">nachobonzon1@gmail.com</a></th>
+           <th>Frontend</th>
            <th>Developer</th>   
        </tr>
-   
 </table>
 <br>
 
