@@ -123,6 +123,18 @@ Resultado: Se definieron 5 historias de usuario principales, priorizadas por el 
 *Formato: Virtual, vía Whatsapp, Discord
 *Resumen: Cada miembro reportó avances, bloqueos y planes diarios. Los principales bloqueos incluyeron configuraciones iniciales de JWT y ajustes en la base de datos para categorías.
 
+*Daily meet*
+
+*Fecha: jueves 12 de mayo de 2025
+*Duración: 35 minutos
+*Formato: Virtual, vía meet.
+*Resumen: Se planteo las correcciones del Sprint 1 y se dividió las tareas asignadas a cada miembro.
+*Implementar pasarela de Mercado Pago.
+*Contacto, modificar el campo de altura y peso para que se oculte a menos que se quiera información nutricional. 
+* Logo, cambio general del color.
+*Producto, mostrar mensaje de error al no haber stock y verificar stock negativo.
+*Producto, mostrar mensaje de confirmación al eliminar producto y categoría.
+*Producto, agregar un pruducto a favorito.
 
 *Sprint Review*
 Fecha: jueves 15 de mayo de 2025
