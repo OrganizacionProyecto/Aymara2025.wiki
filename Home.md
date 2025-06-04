@@ -1,8 +1,10 @@
 # Equipo
-![Equipo](https://drive.google.com/file/d/1F7mazP-xJdp3V5wQVkjlC4OgxeFhWFjS/view?usp=sharing)
+![Logo Code Masters](https://github.com/user-attachments/assets/b3b4ad21-3496-460f-ac26-96112c401d27)
+
 
 <table>
        <tr><h2>Integrantes</h2></tr>
+
        <tr>
            <th>Nombres</th>
            <th>Apellido</th>
