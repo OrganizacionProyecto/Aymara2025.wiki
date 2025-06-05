@@ -1,21 +1,11 @@
-Sprint 0
+Sprint 0 Entrega: 22/04/2025
 
-Planning Sprint 0
-* Daily Scrum (próximamente)
-* Review Sprint 0 (próximamente)
-* Retrospective Sprint 0 (próximamente)
+Sprint 1 Entrega: 14/05/2025
 
-Sprint 1 (próximamente)
-Planning Sprint 1
-* Daily Scrum
-* Review Sprint 1
-* Retrospective Sprint 1
+Sprint 2 Entrega: 04/06/2025
 
-Sprint 2 (próximamente)
-Planning Sprint 2
-* Daily Scrum
-* Review Sprint 2
-* Retrospective Sprint 2
+Entrega final: 13/06/2025
+
 
 ---
 
@@ -186,3 +176,75 @@ Desarrollar la documentación de forma ordenada y completa para mantener actuali
 
 
 Con estas mejoras, buscamos fortalecer nuestra plataforma, asegurando una experiencia más intuitiva, segura y accesible para todos. 
+
+----
+
+Sprint 2 - Aymara: Refinamientos Web y Mobile
+
+Resumen
+
+El Sprint 2 del proyecto Aymara se centró en la optimización y el pulido de funcionalidades clave, abordando mejoras tanto en la aplicación web como en la móvil. Con un fuerte énfasis en la experiencia de usuario, la accesibilidad y la implementación robusta de la pasarela de pago Mercado Pago, este sprint buscó corregir validaciones pendientes, mejorar interfaces y garantizar una navegación más fluida e inclusiva en ambas plataformas. Además, se agregaron nuevas características específicas para la app móvil.
+
+*Objetivos del Sprint*
+
+* Implementar la pasarela de pago de Mercado Pago de forma robusta y con una UX mejorada en ambas plataformas (Web y Mobile).
+
+* Optimizar el formulario de contacto: ocultar campos de altura y peso hasta que se solicite información nutricional, mejorar validaciones y mensajes de error (aplicable a ambas plataformas).
+
+* Mejorar la experiencia de usuario en el carrito de compras: implementar validaciones para stock (evitar cantidades negativas o superiores al disponible) y mostrar mensajes de error claros (aplicable a ambas plataformas).
+
+* Mejorar la accesibilidad general de la aplicación: específicamente en el logo del header y descripciones para lectores de pantalla (aplicable a ambas plataformas).
+
+* Refinar la gestión de productos: mostrar mensajes de error al no haber stock, verificar stock negativo, y mostrar mensajes de confirmación al eliminar productos y categorías (aplicable a ambas plataformas).
+
+* Integrar la funcionalidad de "agregar a favoritos" de forma completa (aplicable a ambas plataformas).
+
+* Implementar el historial de compras en la app mobile.
+
+* Ajustar la sección de "Home" en la app mobile, incluyendo el enlace a la web y la dirección física de la tienda.
+
+*Ceremonia de Planning - Sprint 2*
+
+Fecha: Viernes 16/05/2025
+*Participantes:*
+* JoaquinCamino12 - Camino Alonso Joaquin Nicolas - [Scrum Master]
+* mrMartinOk - Nicolás Emanuel Martin - [Backend]
+* conichan - Figueroa Damián Nicolás - [Backend]
+* waltercamino - Camino Walter Daniel - [Frontend]
+* CeCogot - Cecilia Edith Cogot - [Frontend]
+* Nacho-Bonzon2442 - Gabriel Ignacio Bonzon - [Frontend]
+
+*Duración: 2 horas*
+
+*Resultado*: Se priorizaron las mejoras y funcionalidades pendientes del feedback del Product Owner. Se desglosaron en tareas específicas con sus respectivas estimaciones de esfuerzo, considerando la implementación en ambas plataformas. El equipo se comprometió con el Sprint Backlog, enfocándose en asegurar la calidad, usabilidad y completitud de las características principales. Se separo tareas a cada integrante.
+
+*Daily Scrum*
+Fecha: 19/05, 20/05, 27/05, 31/05, 03/05.
+
+*Frecuencia: Diaria, 15 minutos*
+
+*Formato: Virtual, vía Meet
+
+*Resumen:* Cada miembro del equipo reporta sus avances desde el último Daily, los obstáculos encontrados y las tareas planificadas para el día. Se prestó 
+especial atención a la coordinación entre los equipos de frontend (web y mobile) y backend, dada la complejidad de la integración de Mercado Pago y las validaciones de stock que afectan a ambas interfaces. Tambien se verificaron problemas y testeos relacionados a la app. 
+
+*Sprint Review - Sprint 2 (Próximamente)
+
+Fecha: Viernes 06/06/2025
+
+*Resultado:* Se presentará al Product Owner el incremento funcional completado, incluyendo la pasarela de pago operativa en la web y mobile, las mejoras en el formulario de contacto, las validaciones del carrito de compras y las mejoras de accesibilidad y gestión de productos en ambas plataformas. Se destacará la adición del historial de compras, carrito y pedido y las actualizaciones para la app mobile.
+Retrospective - Sprint 2 (Próximamente)
+
+*Fecha:* Sabado 07/06/2025 (después del Sprint Review)
+
+*Duración:* 1 hora
+
+Lo que aprendimos:
+
+*Aspectos positivos:*
+
+*A mejorar:*
+
+*Desafíos:*
+
+*Acciones a implementar:*
