@@ -18,5 +18,15 @@ Repositorio de la web: [Repositorio Web](https://github.com/OrganizacionProyecto
 
 ## App
 Este es el repositorio donde hemos trabajado en 2024 el proyecto App Mobile, seguiremos usando ese mismo.
+Las mejoras con respecto al release anterior son:
+
+* El carrito es funcional y contiene una pasarela de pago.
+* Pedidos es funcional a traves de mercado pago.
+* Se agrego al home el enlace del sitio web: [https://aymara.netlify.app/](https://github.com/OrganizacionProyecto/Aymara-App/blob/v2.0/url)
+* Mejora en fragment de contacto.
+* El perfil se puede editar y desactivar cuenta.
+* Se realizo cambios para que mejorar accesibilidad.
+* Filtro de productos por categorías.
+* Cambios en registro y validaciones.
 
 Repositorio de la App: [Repositorio App](https://github.com/OrganizacionProyecto/Aymara-App)
