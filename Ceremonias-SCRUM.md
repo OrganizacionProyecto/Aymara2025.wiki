@@ -234,15 +234,15 @@ Fecha: Lunes 9 de Junio de 2025
 Duración: 40 Minutos
 Resultado: Se presenta al Product Owner el incremento funcional incluyendo: 
 
-*Pasarela de pago (MercadoPago modo Sandbox) operativa en la web y mobile 
-*Mejoras en el formulario de contacto
-*Validaciones de campos en Carrito de compras y formulario Contacto
-*Funcionalidad de seleccion "Favoritos" en Productos
-*Filtro de Productos por Categoria
-*Adición del historial de compras, carrito, pedido y las actualizaciones para la app mobile
-*Mejora de visibilidad de imagen corporativa del header incluyendo ademas texto alternativo y atributos ARIA
+Pasarela de pago (MercadoPago modo Sandbox) operativa en la web y mobile 
+- Mejoras en el formulario de contacto
+- Validaciones de campos en Carrito de compras y formulario Contacto
+- Funcionalidad de seleccion "Favoritos" en Productos
+- Filtro de Productos por Categoria
+- Adición del historial de compras, carrito, pedido y las actualizaciones para la app mobile
+- Mejora de visibilidad de imagen corporativa del header incluyendo ademas texto alternativo y atributos ARIA
 
-*Feedback del Product Owner
+*Feedback del Product Owner:*
 *Agregar el campo motivo de consulta
 *Revision de colores en botones y links principales respetando coherencia y accesibilidad
 *Manejo de errores inesperados en conexion con la API de la pasarela de pago
