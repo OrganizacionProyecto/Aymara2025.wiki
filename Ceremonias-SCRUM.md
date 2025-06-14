@@ -243,9 +243,9 @@ Pasarela de pago (MercadoPago modo Sandbox) operativa en la web y mobile
 - Mejora de visibilidad de imagen corporativa del header incluyendo ademas texto alternativo y atributos ARIA
 
 *Feedback del Product Owner:*
-*Agregar el campo motivo de consulta
-*Revision de colores en botones y links principales respetando coherencia y accesibilidad
-*Manejo de errores inesperados en conexion con la API de la pasarela de pago
+- Agregar el campo motivo de consulta
+- Revision de colores en botones y links principales respetando coherencia y accesibilidad
+- Manejo de errores inesperados en conexion con la API de la pasarela de pago
 
 
 *Retrospective - Sprint 2*
