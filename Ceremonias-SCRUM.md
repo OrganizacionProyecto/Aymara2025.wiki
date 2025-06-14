@@ -228,23 +228,51 @@ Fecha: 19/05, 20/05, 27/05, 31/05, 03/05.
 *Resumen:* Cada miembro del equipo reporta sus avances desde el último Daily, los obstáculos encontrados y las tareas planificadas para el día. Se prestó 
 especial atención a la coordinación entre los equipos de frontend (web y mobile) y backend, dada la complejidad de la integración de Mercado Pago y las validaciones de stock que afectan a ambas interfaces. Tambien se verificaron problemas y testeos relacionados a la app. 
 
-*Sprint Review - Sprint 2 (Próximamente)
+*Sprint Review - Sprint 2
 
-Fecha: Viernes 06/06/2025
+Fecha: Lunes 9 de Junio de 2025
+Duración: 40 Minutos
+Resultado: Se presenta al Product Owner el incremento funcional incluyendo: 
 
-*Resultado:* Se presentará al Product Owner el incremento funcional completado, incluyendo la pasarela de pago operativa en la web y mobile, las mejoras en el formulario de contacto, las validaciones del carrito de compras y las mejoras de accesibilidad y gestión de productos en ambas plataformas. Se destacará la adición del historial de compras, carrito y pedido y las actualizaciones para la app mobile.
-Retrospective - Sprint 2 (Próximamente)
+*Pasarela de pago (MercadoPago modo Sandbox) operativa en la web y mobile 
+*Mejoras en el formulario de contacto
+*Validaciones de campos en Carrito de compras y formulario Contacto
+*Funcionalidad de seleccion "Favoritos" en Productos
+*Filtro de Productos por Categoria
+*Adición del historial de compras, carrito, pedido y las actualizaciones para la app mobile
+*Mejora de visibilidad de imagen corporativa del header incluyendo ademas texto alternativo y atributos ARIA
 
-*Fecha:* Sabado 07/06/2025 (después del Sprint Review)
+*Feedback del Product Owner
+*Agregar el campo motivo de consulta
+*Revision de colores en botones y links principales respetando coherencia y accesibilidad
+*Manejo de errores inesperados en conexion con la API de la pasarela de pago
 
-*Duración:* 1 hora
 
-Lo que aprendimos:
+Retrospective - Sprint 2 
+
+
+*Lo que aprendimos:*
+Se adquiere conociemieto sobre integración de herramientas externas y profundizamos conceptos como accesibilidad, correcta documentacion, buenas practicas, testing y gastion de los tiempos. En cuanto a este ultimo se aseguro una correcta distribucion de tareas y colaboracion reciproca entre los integrantes del grupo que nos dejaron una valiosa experiencia previa al ejercicio de la profesión.
+
 
 *Aspectos positivos:*
+*Gracias a la pasarela de pago se logra completar el circuito de compra del cliente en forma segura y privada
+*Con las validaciones en los diversos formularios se reduce el margen de errores y el correcto uso de la aplicación.
+
 
 *A mejorar:*
+*Asegurar el correcto orden de prioridad para cada tarea para evitar dejar pendientes
+*Mantener la documentacion y seguimiento de ceremonias al día
+*Incluir pruebas automatizadas con cierta periodicidad
+
 
 *Desafíos:*
+*Mantener un equilibrio entre el diseño estetico y funcionalidad en ambas plataformas
+
 
 *Acciones a implementar:*
+*Evaluar automatizacion de pruebas en futuras funcionalidades
+*Corregir contraste en links y botones
+*Crear etiquetas necesarias para Issues en estado pendiente
+
+
