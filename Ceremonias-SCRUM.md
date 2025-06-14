@@ -121,7 +121,7 @@ Resultado: Se definieron 5 historias de usuario principales, priorizadas por el 
 *Resumen: Se planteo las correcciones del Sprint 1 y se dividió las tareas asignadas a cada miembro.
 *Implementar pasarela de Mercado Pago.
 *Contacto, modificar el campo de altura y peso para que se oculte a menos que se quiera información nutricional. 
-* Logo, cambio general del color.
+*Logo, cambio general del color.
 *Producto, mostrar mensaje de error al no haber stock y verificar stock negativo.
 *Producto, mostrar mensaje de confirmación al eliminar producto y categoría.
 *Producto, agregar un pruducto a favorito.
@@ -225,10 +225,10 @@ Fecha: 19/05, 20/05, 27/05, 31/05, 03/05.
 
 *Formato: Virtual, vía Meet
 
-*Resumen:* Cada miembro del equipo reporta sus avances desde el último Daily, los obstáculos encontrados y las tareas planificadas para el día. Se prestó 
+*Resumen*: Cada miembro del equipo reporta sus avances desde el último Daily, los obstáculos encontrados y las tareas planificadas para el día. Se prestó 
 especial atención a la coordinación entre los equipos de frontend (web y mobile) y backend, dada la complejidad de la integración de Mercado Pago y las validaciones de stock que afectan a ambas interfaces. Tambien se verificaron problemas y testeos relacionados a la app. 
 
-*Sprint Review - Sprint 2
+*Sprint Review - Sprint 2*
 
 Fecha: Lunes 9 de Junio de 2025
 Duración: 40 Minutos
@@ -248,7 +248,7 @@ Pasarela de pago (MercadoPago modo Sandbox) operativa en la web y mobile
 *Manejo de errores inesperados en conexion con la API de la pasarela de pago
 
 
-Retrospective - Sprint 2 
+*Retrospective - Sprint 2*
 
 
 *Lo que aprendimos:*
@@ -256,23 +256,23 @@ Se adquiere conociemieto sobre integración de herramientas externas y profundiz
 
 
 *Aspectos positivos:*
-*Gracias a la pasarela de pago se logra completar el circuito de compra del cliente en forma segura y privada
-*Con las validaciones en los diversos formularios se reduce el margen de errores y el correcto uso de la aplicación.
+- Gracias a la pasarela de pago se logra completar el circuito de compra del cliente en forma segura y privada
+- Con las validaciones en los diversos formularios se reduce el margen de errores y el correcto uso de la aplicación.
 
 
 *A mejorar:*
-*Asegurar el correcto orden de prioridad para cada tarea para evitar dejar pendientes
-*Mantener la documentacion y seguimiento de ceremonias al día
-*Incluir pruebas automatizadas con cierta periodicidad
+- Asegurar el correcto orden de prioridad para cada tarea para evitar dejar pendientes
+- Mantener la documentacion y seguimiento de ceremonias al día
+- Incluir pruebas automatizadas con cierta periodicidad
 
 
 *Desafíos:*
-*Mantener un equilibrio entre el diseño estetico y funcionalidad en ambas plataformas
+- Mantener un equilibrio entre el diseño estetico y funcionalidad en ambas plataformas
 
 
 *Acciones a implementar:*
-*Evaluar automatizacion de pruebas en futuras funcionalidades
-*Corregir contraste en links y botones
-*Crear etiquetas necesarias para Issues en estado pendiente
+- Evaluar automatizacion de pruebas en futuras funcionalidades
+- Corregir contraste en links y botones
+- Crear etiquetas necesarias para Issues en estado pendiente
 
 
